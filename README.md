@@ -2,8 +2,6 @@
 
 ManageApp is a simple and efficient management system for your products and users. Built with Laravel as the backend and React (Inertia.js) as the frontend, everything you need in one place.
 
-![ManageApp Preview](https://via.placeholder.com/800x400/3B82F6/ffffff?text=ManageApp+Dashboard)
-
 ## 🚀 Features
 
 -   **Product Management**: Easily add, edit, and organize your products
